@@ -1,0 +1,135 @@
+# Kannada Dictionary (ಕನ್ನಡ ನಿಘಂಟು)
+
+> Free online Kannada–English dictionary with nearly 140,000 Kannada words and 247,000+ English definitions. Search in Kannada script, roman letters, or English. About 120 common words also have Hindi, Tamil, Telugu and Malayalam translations (approximate, via English).
+
+- Home: https://avigyani.com/kannada-dictionary/
+- About & sources: https://avigyani.com/kannada-dictionary/about.html
+- Sitemap: https://avigyani.com/kannada-dictionary/sitemap.xml
+
+## Common words
+
+- ನಮಸ್ಕಾರ (namaskāra) — hello: https://avigyani.com/kannada-dictionary/words/namaskara.html
+- ಧನ್ಯವಾದ (dhanya vāda) — thank you: https://avigyani.com/kannada-dictionary/words/dhanya-vada.html
+- ಸ್ವಾಗತ (svāgata) — welcome: https://avigyani.com/kannada-dictionary/words/svagata.html
+- ವಿದಾಯ (vidāya) — goodbye: https://avigyani.com/kannada-dictionary/words/vidaya.html
+- ನಮಸ್ತೆ (namaste) — hello: https://avigyani.com/kannada-dictionary/words/namaste.html
+- ಬೀಳ್ಕೊಡುಗೆ (bīḷkoḍuge) — farewell: https://avigyani.com/kannada-dictionary/words/bilkoduge.html
+- ಕ್ಷಮೆ (kṣame) — forgiveness: https://avigyani.com/kannada-dictionary/words/ksame.html
+- ದಯವಿಟ್ಟು () — please: https://avigyani.com/kannada-dictionary/words/please.html
+- ಹೌದು (haudi) — yes: https://avigyani.com/kannada-dictionary/words/haudi.html
+- ಇಲ್ಲ (illa) — no: https://avigyani.com/kannada-dictionary/words/illa.html
+- ಶುಭಾಶಯ (śubhāśaya) — best wishes: https://avigyani.com/kannada-dictionary/words/subhasaya.html
+- ಕ್ಷೇಮ (kṣēma) — well-being: https://avigyani.com/kannada-dictionary/words/ksema.html
+- ಸುಪ್ರಭಾತ (suprabhāta) — good morning: https://avigyani.com/kannada-dictionary/words/suprabhata.html
+- ಅಮ್ಮ (amma) — mother: https://avigyani.com/kannada-dictionary/words/amma.html
+- ಅಪ್ಪ (appa) — father: https://avigyani.com/kannada-dictionary/words/appa.html
+- ಅಣ್ಣ (aṇṇa) — elder brother: https://avigyani.com/kannada-dictionary/words/anna.html
+- ತಮ್ಮ (tamma) — younger brother: https://avigyani.com/kannada-dictionary/words/tamma.html
+- ಅಕ್ಕ (akka) — elder sister: https://avigyani.com/kannada-dictionary/words/akka.html
+- ತಂಗಿ (taŋgi) — younger sister: https://avigyani.com/kannada-dictionary/words/tangi.html
+- ಮಗ (maga) — son: https://avigyani.com/kannada-dictionary/words/maga.html
+- ಮಗಳು (magaḷu) — daughter: https://avigyani.com/kannada-dictionary/words/magalu.html
+- ಅಜ್ಜ (ajja) — grandfather: https://avigyani.com/kannada-dictionary/words/ajja.html
+- ಅಜ್ಜಿ (ajji) — grandmother: https://avigyani.com/kannada-dictionary/words/ajji.html
+- ಗಂಡ (gaṇḍa) — husband: https://avigyani.com/kannada-dictionary/words/ganda.html
+- ಹೆಂಡತಿ (heṇḍati) — wife: https://avigyani.com/kannada-dictionary/words/hendati.html
+- ಮಗು (magu) — child: https://avigyani.com/kannada-dictionary/words/magu.html
+- ಕುಟುಂಬ (kuṭumba) — family: https://avigyani.com/kannada-dictionary/words/kutumba.html
+- ಸ್ನೇಹಿತ (snēhita) — friend: https://avigyani.com/kannada-dictionary/words/snehita.html
+- ಅನ್ನ (anna) — rice: https://avigyani.com/kannada-dictionary/words/anna-2.html
+- ನೀರು (nīru) — water: https://avigyani.com/kannada-dictionary/words/niru.html
+- ಹಾಲು (hālu) — milk: https://avigyani.com/kannada-dictionary/words/halu.html
+- ರೊಟ್ಟಿ (roṭṭi) — bread: https://avigyani.com/kannada-dictionary/words/rotti.html
+- ಹಣ್ಣು (haṇṇu) — fruit: https://avigyani.com/kannada-dictionary/words/hannu.html
+- ತರಕಾರಿ (tarakāri) — vegetable: https://avigyani.com/kannada-dictionary/words/tarakari.html
+- ಮಾಂಸ (māmsa) — meat: https://avigyani.com/kannada-dictionary/words/mamsa.html
+- ಮೀನು (mīnu) — fish: https://avigyani.com/kannada-dictionary/words/minu.html
+- ಮೊಟ್ಟೆ (moṭṭe) — egg: https://avigyani.com/kannada-dictionary/words/motte.html
+- ಸಕ್ಕರೆ (sakkare) — sugar: https://avigyani.com/kannada-dictionary/words/sakkare.html
+- ಉಪ್ಪು (uppu) — salt: https://avigyani.com/kannada-dictionary/words/uppu.html
+- ಚಹಾ (cahā) — tea: https://avigyani.com/kannada-dictionary/words/caha.html
+- ಕಾಫಿ (kāphi) — coffee: https://avigyani.com/kannada-dictionary/words/kaphi.html
+- ಬೆಣ್ಣೆ (beṇṇe) — butter: https://avigyani.com/kannada-dictionary/words/benne.html
+- ಮೊಸರು (mosaru) — curd: https://avigyani.com/kannada-dictionary/words/mosaru.html
+- ಊಟ (ūṭa) — meal: https://avigyani.com/kannada-dictionary/words/uta.html
+- ಕಣ್ಣು (kaṇṇu) — eye: https://avigyani.com/kannada-dictionary/words/kannu.html
+- ಕಿವಿ (kivi) — ear: https://avigyani.com/kannada-dictionary/words/kivi.html
+- ಮೂಗು (mūgu) — nose: https://avigyani.com/kannada-dictionary/words/mugu.html
+- ಬಾಯಿ (bāyi) — mouth: https://avigyani.com/kannada-dictionary/words/bayi.html
+- ಕೈ (kai) — hand: https://avigyani.com/kannada-dictionary/words/kai.html
+- ಕಾಲು (kālu) — leg: https://avigyani.com/kannada-dictionary/words/kalu.html
+- ತಲೆ (tale) — head: https://avigyani.com/kannada-dictionary/words/tale.html
+- ಹೃದಯ (hřdaya) — heart: https://avigyani.com/kannada-dictionary/words/hrdaya.html
+- ಹಲ್ಲು (hallu) — tooth: https://avigyani.com/kannada-dictionary/words/hallu.html
+- ಕೂದಲು (kūdalu) — hair: https://avigyani.com/kannada-dictionary/words/kudalu.html
+- ಬೆರಳು (beraḷu) — finger: https://avigyani.com/kannada-dictionary/words/beralu.html
+- ಚರ್ಮ (carma) — skin: https://avigyani.com/kannada-dictionary/words/carma.html
+- ಸೂರ್ಯ (sūrya) — sun: https://avigyani.com/kannada-dictionary/words/surya.html
+- ಚಂದ್ರ (candra) — moon: https://avigyani.com/kannada-dictionary/words/candra.html
+- ನಕ್ಷತ್ರ (nakṣatra) — star: https://avigyani.com/kannada-dictionary/words/naksatra.html
+- ಮಳೆ (maḷe) — rain: https://avigyani.com/kannada-dictionary/words/male.html
+- ಮೋಡ (mōḍa) — cloud: https://avigyani.com/kannada-dictionary/words/moda.html
+- ಗಾಳಿ (gāḷi) — wind: https://avigyani.com/kannada-dictionary/words/gali.html
+- ಬೆಂಕಿ (benki) — fire: https://avigyani.com/kannada-dictionary/words/benki.html
+- ಭೂಮಿ (bhūmi) — earth: https://avigyani.com/kannada-dictionary/words/bhumi.html
+- ಆಕಾಶ (ākāśa) — sky: https://avigyani.com/kannada-dictionary/words/akasa.html
+- ಸಮುದ್ರ (samudra) — sea: https://avigyani.com/kannada-dictionary/words/samudra.html
+- ನದಿ (nadi) — river: https://avigyani.com/kannada-dictionary/words/nadi.html
+- ಪರ್ವತ (parvata) — mountain: https://avigyani.com/kannada-dictionary/words/parvata.html
+- ಮರ (mara) — tree: https://avigyani.com/kannada-dictionary/words/mara.html
+- ಹೂವು (hūvu) — flower: https://avigyani.com/kannada-dictionary/words/huvu.html
+- ಮನೆ (mane) — house: https://avigyani.com/kannada-dictionary/words/mane.html
+- ಬಾಗಿಲು (bāgilu) — door: https://avigyani.com/kannada-dictionary/words/bagilu.html
+- ಕಿಟಕಿ (kiṭaki) — window: https://avigyani.com/kannada-dictionary/words/kitaki.html
+- ಮೇಜು (mēju) — table: https://avigyani.com/kannada-dictionary/words/meju.html
+- ಕುರ್ಚಿ (kurci) — chair: https://avigyani.com/kannada-dictionary/words/kurci.html
+- ಹಾಸಿಗೆ (hāsige) — bed: https://avigyani.com/kannada-dictionary/words/hasige.html
+- ಪಾಕಶಾಲೆ (pāka śale) — kitchen: https://avigyani.com/kannada-dictionary/words/paka-sale.html
+- ಪುಸ್ತಕ (pustaka) — book: https://avigyani.com/kannada-dictionary/words/pustaka.html
+- ದೀಪ (dīpa) — lamp: https://avigyani.com/kannada-dictionary/words/dipa.html
+- ಕನ್ನಡಿ (kannaḍi) — mirror: https://avigyani.com/kannada-dictionary/words/kannadi.html
+- ಗಡಿಯಾರ (gaḍiyāra) — clock: https://avigyani.com/kannada-dictionary/words/gadiyara.html
+- ಕೀಲಿ (kīli) — key: https://avigyani.com/kannada-dictionary/words/kili.html
+- ಹೋಗು (hōgu) — go: https://avigyani.com/kannada-dictionary/words/hogu.html
+- ಬರು (baru) — come: https://avigyani.com/kannada-dictionary/words/baru.html
+- ತಿನ್ನು (tinnu) — eat: https://avigyani.com/kannada-dictionary/words/tinnu.html
+- ಕುಡಿ (kuḍi) — drink: https://avigyani.com/kannada-dictionary/words/kudi.html
+- ಓದು (ōdu) — read: https://avigyani.com/kannada-dictionary/words/odu.html
+- ಬರೆ (bare) — write: https://avigyani.com/kannada-dictionary/words/bare.html
+- ನೋಡು (nōḍu) — see: https://avigyani.com/kannada-dictionary/words/nodu.html
+- ಕೇಳು (kēḷu) — listen: https://avigyani.com/kannada-dictionary/words/kelu.html
+- ಮಾತಾಡು (mātāḍu) — speak: https://avigyani.com/kannada-dictionary/words/matadu.html
+- ನಡೆ (naḍe) — walk: https://avigyani.com/kannada-dictionary/words/nade.html
+- ಓಡು (ōḍu) — run: https://avigyani.com/kannada-dictionary/words/odu-2.html
+- ಮಲಗು (malagu) — sleep: https://avigyani.com/kannada-dictionary/words/malagu.html
+- ಏಳು (ēḷu) — wake up: https://avigyani.com/kannada-dictionary/words/elu.html
+- ಮಾಡು (māḍu) — do: https://avigyani.com/kannada-dictionary/words/madu.html
+- ಒಂದು (ondu) — one: https://avigyani.com/kannada-dictionary/words/ondu.html
+- ಎರಡು (eraḍu) — two: https://avigyani.com/kannada-dictionary/words/eradu.html
+- ಮೂರು (mūru) — three: https://avigyani.com/kannada-dictionary/words/muru.html
+- ನಾಲ್ಕು (nālku) — four: https://avigyani.com/kannada-dictionary/words/nalku.html
+- ಐದು (aidu) — five: https://avigyani.com/kannada-dictionary/words/aidu.html
+- ಆರು (āru) — six: https://avigyani.com/kannada-dictionary/words/aru.html
+- ಏಳು (ēḷu) — seven: https://avigyani.com/kannada-dictionary/words/elu-2.html
+- ಎಂಟು (eṇṭu) — eight: https://avigyani.com/kannada-dictionary/words/entu.html
+- ಒಂಬತ್ತು (ombattu) — nine: https://avigyani.com/kannada-dictionary/words/ombattu.html
+- ಹತ್ತು (hattu) — ten: https://avigyani.com/kannada-dictionary/words/hattu.html
+- ನೂರು (nu1ru) — hundred: https://avigyani.com/kannada-dictionary/words/nuru.html
+- ಸಾವಿರ (sāvira) — thousand: https://avigyani.com/kannada-dictionary/words/savira.html
+- ದಿನ (dina) — day: https://avigyani.com/kannada-dictionary/words/dina.html
+- ರಾತ್ರಿ (rātri) — night: https://avigyani.com/kannada-dictionary/words/ratri.html
+- ಬೆಳಿಗ್ಗೆ (beḷigge) — morning: https://avigyani.com/kannada-dictionary/words/beligge.html
+- ಸಂಜೆ (sanje) — evening: https://avigyani.com/kannada-dictionary/words/sanje.html
+- ವಾರ (vāra) — week: https://avigyani.com/kannada-dictionary/words/vara.html
+- ತಿಂಗಳು (tiŋgaḷu) — month: https://avigyani.com/kannada-dictionary/words/tingalu.html
+- ವರ್ಷ (varṣa) — year: https://avigyani.com/kannada-dictionary/words/varsa.html
+- ಇಂದು (indu) — today: https://avigyani.com/kannada-dictionary/words/indu.html
+- ನಾಳೆ (nāḷe) — tomorrow: https://avigyani.com/kannada-dictionary/words/nale.html
+- ನಿನ್ನೆ (ninne) — yesterday: https://avigyani.com/kannada-dictionary/words/ninne.html
+- ಈಗ (īga) — now: https://avigyani.com/kannada-dictionary/words/iga.html
+- ಸಮಯ (samaya) — time: https://avigyani.com/kannada-dictionary/words/samaya.html
+
+## Data
+
+- English meanings: Alar Kannada–English dictionary, V. Krishna, Open Database License (ODbL) — https://github.com/alar-dict/data, https://alar.ink
+- Other-language translations (common words only): approximate, English-pivot.

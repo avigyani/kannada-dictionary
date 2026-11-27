@@ -1,0 +1,301 @@
+/* Kannada Dictionary — client-side search.
+   Data is split by first letter and loaded on demand.
+   MANIFEST and COMMON are embedded by the build script. */
+(function () {
+  'use strict';
+  var MANIFEST = {"types": ["noun", "independent clause", "preposition", "interjection", "verb", "adjective", "adverb", "conjunction", "", "sentence", "pronoun", "suffix", "prepositional phrase", "pr.p.", "prefix", "ವ.", "v+c32968.", "v.."], "totalWords": 139991, "heads": {"ಅ": 0, "ಆ": 1, "ಉ": 2, "ಕ": 3, "ಗ": 4, "ಚ": 5, "ಜ": 6, "ತ": 7, "ದ": 8, "ನ": 9, "ಪ": 10, "ಬ": 11, "ಮ": 12, "ವ": 13, "ಸ": 14, "ಹ": 15, "ಇ": 16, "ಈ": 16, "ಊ": 16, "ಋ": 16, "ಎ": 16, "ಏ": 16, "ಐ": 16, "ಒ": 16, "ಓ": 16, "ಔ": 16, "ಖ": 16, "ಘ": 16, "ಙ": 16, "ಛ": 16, "ಝ": 16, "ಞ": 16, "ಟ": 16, "ಠ": 16, "ಡ": 16, "ಢ": 16, "ಣ": 16, "ಥ": 16, "ಧ": 16, "ಫ": 16, "ಭ": 16, "ಯ": 17, "ರ": 17, "ಱ": 17, "ಲ": 17, "ಶ": 17, "ಷ": 17, "ಳ": 17, "ೞ": 17, "1": 17}, "files": [{"file": "kn-ಅ.json", "heads": ["ಅ"], "words": 13436, "bytes": 2055025}, {"file": "kn-ಆ.json", "heads": ["ಆ"], "words": 3538, "bytes": 554189}, {"file": "kn-ಉ.json", "heads": ["ಉ"], "words": 3598, "bytes": 582879}, {"file": "kn-ಕ.json", "heads": ["ಕ"], "words": 18921, "bytes": 2899721}, {"file": "kn-ಗ.json", "heads": ["ಗ"], "words": 6137, "bytes": 954637}, {"file": "kn-ಚ.json", "heads": ["ಚ"], "words": 3885, "bytes": 578423}, {"file": "kn-ಜ.json", "heads": ["ಜ"], "words": 3359, "bytes": 499224}, {"file": "kn-ತ.json", "heads": ["ತ"], "words": 6431, "bytes": 1012906}, {"file": "kn-ದ.json", "heads": ["ದ"], "words": 4624, "bytes": 676438}, {"file": "kn-ನ.json", "heads": ["ನ"], "words": 7317, "bytes": 1099093}, {"file": "kn-ಪ.json", "heads": ["ಪ"], "words": 11100, "bytes": 1828222}, {"file": "kn-ಬ.json", "heads": ["ಬ"], "words": 6676, "bytes": 979024}, {"file": "kn-ಮ.json", "heads": ["ಮ"], "words": 9313, "bytes": 1426129}, {"file": "kn-ವ.json", "heads": ["ವ"], "words": 5409, "bytes": 895474}, {"file": "kn-ಸ.json", "heads": ["ಸ"], "words": 9826, "bytes": 1531029}, {"file": "kn-ಹ.json", "heads": ["ಹ"], "words": 5752, "bytes": 846539}, {"file": "kn-misc-17.json", "heads": ["ಇ", "ಈ", "ಊ", "ಋ", "ಎ", "ಏ", "ಐ", "ಒ", "ಓ", "ಔ", "ಖ", "ಘ", "ಙ", "ಛ", "ಝ", "ಞ", "ಟ", "ಠ", "ಡ", "ಢ", "ಣ", "ಥ", "ಧ", "ಫ", "ಭ"], "words": 13754, "bytes": 2066270}, {"file": "kn-misc-18.json", "heads": ["ಯ", "ರ", "ಱ", "ಲ", "ಶ", "ಷ", "ಳ", "ೞ", "1"], "words": 6915, "bytes": 1007756}], "headCounts": {"ಅ": 13436, "ಆ": 3538, "1": 1, "ಇ": 1854, "ಈ": 297, "ಉ": 3598, "ಊ": 371, "ಋ": 144, "ಎ": 1813, "ಏ": 672, "ಐ": 220, "ಒ": 1812, "ಓ": 418, "ಔ": 123, "ಕ": 18921, "ನ": 7317, "ಖ": 894, "ಗ": 6137, "ಘ": 488, "ಙ": 3, "ಚ": 3885, "ಛ": 265, "ಜ": 3359, "ಝ": 214, "ಞ": 2, "ಟ": 316, "ಠ": 146, "ಡ": 601, "ಢ": 88, "ಣ": 6, "ತ": 6431, "ಥ": 82, "ದ": 4624, "ಧ": 975, "ಪ": 11100, "ಫ": 331, "ಬ": 6676, "ಭ": 1619, "ಮ": 9313, "ವ": 5409, "ಯ": 635, "ರ": 2192, "ಲ": 1396, "ಶ": 2436, "ಷ": 174, "ಸ": 9826, "ಹ": 5752, "ಳ": 7, "ಱ": 69, "ೞ": 5}};
+  var COMMON = [{"kn": "ನಮಸ್ಕಾರ", "en": "hello", "slug": "namaskara", "cat": "greetings"}, {"kn": "ಧನ್ಯವಾದ", "en": "thank you", "slug": "dhanya-vada", "cat": "greetings"}, {"kn": "ಸ್ವಾಗತ", "en": "welcome", "slug": "svagata", "cat": "greetings"}, {"kn": "ವಿದಾಯ", "en": "goodbye", "slug": "vidaya", "cat": "greetings"}, {"kn": "ನಮಸ್ತೆ", "en": "hello", "slug": "namaste", "cat": "greetings"}, {"kn": "ಬೀಳ್ಕೊಡುಗೆ", "en": "farewell", "slug": "bilkoduge", "cat": "greetings"}, {"kn": "ಕ್ಷಮೆ", "en": "forgiveness", "slug": "ksame", "cat": "greetings"}, {"kn": "ದಯವಿಟ್ಟು", "en": "please", "slug": "please", "cat": "greetings"}, {"kn": "ಹೌದು", "en": "yes", "slug": "haudi", "cat": "greetings"}, {"kn": "ಇಲ್ಲ", "en": "no", "slug": "illa", "cat": "greetings"}, {"kn": "ಶುಭಾಶಯ", "en": "best wishes", "slug": "subhasaya", "cat": "greetings"}, {"kn": "ಕ್ಷೇಮ", "en": "well-being", "slug": "ksema", "cat": "greetings"}, {"kn": "ಸುಪ್ರಭಾತ", "en": "good morning", "slug": "suprabhata", "cat": "greetings"}, {"kn": "ಅಮ್ಮ", "en": "mother", "slug": "amma", "cat": "family"}, {"kn": "ಅಪ್ಪ", "en": "father", "slug": "appa", "cat": "family"}, {"kn": "ಅಣ್ಣ", "en": "elder brother", "slug": "anna", "cat": "family"}, {"kn": "ತಮ್ಮ", "en": "younger brother", "slug": "tamma", "cat": "family"}, {"kn": "ಅಕ್ಕ", "en": "elder sister", "slug": "akka", "cat": "family"}, {"kn": "ತಂಗಿ", "en": "younger sister", "slug": "tangi", "cat": "family"}, {"kn": "ಮಗ", "en": "son", "slug": "maga", "cat": "family"}, {"kn": "ಮಗಳು", "en": "daughter", "slug": "magalu", "cat": "family"}, {"kn": "ಅಜ್ಜ", "en": "grandfather", "slug": "ajja", "cat": "family"}, {"kn": "ಅಜ್ಜಿ", "en": "grandmother", "slug": "ajji", "cat": "family"}, {"kn": "ಗಂಡ", "en": "husband", "slug": "ganda", "cat": "family"}, {"kn": "ಹೆಂಡತಿ", "en": "wife", "slug": "hendati", "cat": "family"}, {"kn": "ಮಗು", "en": "child", "slug": "magu", "cat": "family"}, {"kn": "ಕುಟುಂಬ", "en": "family", "slug": "kutumba", "cat": "family"}, {"kn": "ಸ್ನೇಹಿತ", "en": "friend", "slug": "snehita", "cat": "family"}, {"kn": "ಅನ್ನ", "en": "rice", "slug": "anna-2", "cat": "food"}, {"kn": "ನೀರು", "en": "water", "slug": "niru", "cat": "food"}, {"kn": "ಹಾಲು", "en": "milk", "slug": "halu", "cat": "food"}, {"kn": "ರೊಟ್ಟಿ", "en": "bread", "slug": "rotti", "cat": "food"}, {"kn": "ಹಣ್ಣು", "en": "fruit", "slug": "hannu", "cat": "food"}, {"kn": "ತರಕಾರಿ", "en": "vegetable", "slug": "tarakari", "cat": "food"}, {"kn": "ಮಾಂಸ", "en": "meat", "slug": "mamsa", "cat": "food"}, {"kn": "ಮೀನು", "en": "fish", "slug": "minu", "cat": "food"}, {"kn": "ಮೊಟ್ಟೆ", "en": "egg", "slug": "motte", "cat": "food"}, {"kn": "ಸಕ್ಕರೆ", "en": "sugar", "slug": "sakkare", "cat": "food"}, {"kn": "ಉಪ್ಪು", "en": "salt", "slug": "uppu", "cat": "food"}, {"kn": "ಚಹಾ", "en": "tea", "slug": "caha", "cat": "food"}, {"kn": "ಕಾಫಿ", "en": "coffee", "slug": "kaphi", "cat": "food"}, {"kn": "ಬೆಣ್ಣೆ", "en": "butter", "slug": "benne", "cat": "food"}, {"kn": "ಮೊಸರು", "en": "curd", "slug": "mosaru", "cat": "food"}, {"kn": "ಊಟ", "en": "meal", "slug": "uta", "cat": "food"}, {"kn": "ಕಣ್ಣು", "en": "eye", "slug": "kannu", "cat": "body"}, {"kn": "ಕಿವಿ", "en": "ear", "slug": "kivi", "cat": "body"}, {"kn": "ಮೂಗು", "en": "nose", "slug": "mugu", "cat": "body"}, {"kn": "ಬಾಯಿ", "en": "mouth", "slug": "bayi", "cat": "body"}, {"kn": "ಕೈ", "en": "hand", "slug": "kai", "cat": "body"}, {"kn": "ಕಾಲು", "en": "leg", "slug": "kalu", "cat": "body"}, {"kn": "ತಲೆ", "en": "head", "slug": "tale", "cat": "body"}, {"kn": "ಹೃದಯ", "en": "heart", "slug": "hrdaya", "cat": "body"}, {"kn": "ಹಲ್ಲು", "en": "tooth", "slug": "hallu", "cat": "body"}, {"kn": "ಕೂದಲು", "en": "hair", "slug": "kudalu", "cat": "body"}, {"kn": "ಬೆರಳು", "en": "finger", "slug": "beralu", "cat": "body"}, {"kn": "ಚರ್ಮ", "en": "skin", "slug": "carma", "cat": "body"}, {"kn": "ಸೂರ್ಯ", "en": "sun", "slug": "surya", "cat": "nature"}, {"kn": "ಚಂದ್ರ", "en": "moon", "slug": "candra", "cat": "nature"}, {"kn": "ನಕ್ಷತ್ರ", "en": "star", "slug": "naksatra", "cat": "nature"}, {"kn": "ಮಳೆ", "en": "rain", "slug": "male", "cat": "nature"}, {"kn": "ಮೋಡ", "en": "cloud", "slug": "moda", "cat": "nature"}, {"kn": "ಗಾಳಿ", "en": "wind", "slug": "gali", "cat": "nature"}, {"kn": "ಬೆಂಕಿ", "en": "fire", "slug": "benki", "cat": "nature"}, {"kn": "ಭೂಮಿ", "en": "earth", "slug": "bhumi", "cat": "nature"}, {"kn": "ಆಕಾಶ", "en": "sky", "slug": "akasa", "cat": "nature"}, {"kn": "ಸಮುದ್ರ", "en": "sea", "slug": "samudra", "cat": "nature"}, {"kn": "ನದಿ", "en": "river", "slug": "nadi", "cat": "nature"}, {"kn": "ಪರ್ವತ", "en": "mountain", "slug": "parvata", "cat": "nature"}, {"kn": "ಮರ", "en": "tree", "slug": "mara", "cat": "nature"}, {"kn": "ಹೂವು", "en": "flower", "slug": "huvu", "cat": "nature"}, {"kn": "ಮನೆ", "en": "house", "slug": "mane", "cat": "home"}, {"kn": "ಬಾಗಿಲು", "en": "door", "slug": "bagilu", "cat": "home"}, {"kn": "ಕಿಟಕಿ", "en": "window", "slug": "kitaki", "cat": "home"}, {"kn": "ಮೇಜು", "en": "table", "slug": "meju", "cat": "home"}, {"kn": "ಕುರ್ಚಿ", "en": "chair", "slug": "kurci", "cat": "home"}, {"kn": "ಹಾಸಿಗೆ", "en": "bed", "slug": "hasige", "cat": "home"}, {"kn": "ಪಾಕಶಾಲೆ", "en": "kitchen", "slug": "paka-sale", "cat": "home"}, {"kn": "ಪುಸ್ತಕ", "en": "book", "slug": "pustaka", "cat": "home"}, {"kn": "ದೀಪ", "en": "lamp", "slug": "dipa", "cat": "home"}, {"kn": "ಕನ್ನಡಿ", "en": "mirror", "slug": "kannadi", "cat": "home"}, {"kn": "ಗಡಿಯಾರ", "en": "clock", "slug": "gadiyara", "cat": "home"}, {"kn": "ಕೀಲಿ", "en": "key", "slug": "kili", "cat": "home"}, {"kn": "ಹೋಗು", "en": "go", "slug": "hogu", "cat": "verbs"}, {"kn": "ಬರು", "en": "come", "slug": "baru", "cat": "verbs"}, {"kn": "ತಿನ್ನು", "en": "eat", "slug": "tinnu", "cat": "verbs"}, {"kn": "ಕುಡಿ", "en": "drink", "slug": "kudi", "cat": "verbs"}, {"kn": "ಓದು", "en": "read", "slug": "odu", "cat": "verbs"}, {"kn": "ಬರೆ", "en": "write", "slug": "bare", "cat": "verbs"}, {"kn": "ನೋಡು", "en": "see", "slug": "nodu", "cat": "verbs"}, {"kn": "ಕೇಳು", "en": "listen", "slug": "kelu", "cat": "verbs"}, {"kn": "ಮಾತಾಡು", "en": "speak", "slug": "matadu", "cat": "verbs"}, {"kn": "ನಡೆ", "en": "walk", "slug": "nade", "cat": "verbs"}, {"kn": "ಓಡು", "en": "run", "slug": "odu-2", "cat": "verbs"}, {"kn": "ಮಲಗು", "en": "sleep", "slug": "malagu", "cat": "verbs"}, {"kn": "ಏಳು", "en": "wake up", "slug": "elu", "cat": "verbs"}, {"kn": "ಮಾಡು", "en": "do", "slug": "madu", "cat": "verbs"}, {"kn": "ಒಂದು", "en": "one", "slug": "ondu", "cat": "numbers"}, {"kn": "ಎರಡು", "en": "two", "slug": "eradu", "cat": "numbers"}, {"kn": "ಮೂರು", "en": "three", "slug": "muru", "cat": "numbers"}, {"kn": "ನಾಲ್ಕು", "en": "four", "slug": "nalku", "cat": "numbers"}, {"kn": "ಐದು", "en": "five", "slug": "aidu", "cat": "numbers"}, {"kn": "ಆರು", "en": "six", "slug": "aru", "cat": "numbers"}, {"kn": "ಏಳು", "en": "seven", "slug": "elu-2", "cat": "numbers"}, {"kn": "ಎಂಟು", "en": "eight", "slug": "entu", "cat": "numbers"}, {"kn": "ಒಂಬತ್ತು", "en": "nine", "slug": "ombattu", "cat": "numbers"}, {"kn": "ಹತ್ತು", "en": "ten", "slug": "hattu", "cat": "numbers"}, {"kn": "ನೂರು", "en": "hundred", "slug": "nuru", "cat": "numbers"}, {"kn": "ಸಾವಿರ", "en": "thousand", "slug": "savira", "cat": "numbers"}, {"kn": "ದಿನ", "en": "day", "slug": "dina", "cat": "time"}, {"kn": "ರಾತ್ರಿ", "en": "night", "slug": "ratri", "cat": "time"}, {"kn": "ಬೆಳಿಗ್ಗೆ", "en": "morning", "slug": "beligge", "cat": "time"}, {"kn": "ಸಂಜೆ", "en": "evening", "slug": "sanje", "cat": "time"}, {"kn": "ವಾರ", "en": "week", "slug": "vara", "cat": "time"}, {"kn": "ತಿಂಗಳು", "en": "month", "slug": "tingalu", "cat": "time"}, {"kn": "ವರ್ಷ", "en": "year", "slug": "varsa", "cat": "time"}, {"kn": "ಇಂದು", "en": "today", "slug": "indu", "cat": "time"}, {"kn": "ನಾಳೆ", "en": "tomorrow", "slug": "nale", "cat": "time"}, {"kn": "ನಿನ್ನೆ", "en": "yesterday", "slug": "ninne", "cat": "time"}, {"kn": "ಈಗ", "en": "now", "slug": "iga", "cat": "time"}, {"kn": "ಸಮಯ", "en": "time", "slug": "samaya", "cat": "time"}];
+  var ORDER = 'ಅಆಇಈಉಊಋಎಏಐಒಓಔಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ'.split('');
+  var DATA = 'data/';
+  var cache = {};          // fileIdx -> words array
+  var phoneCache = null;   // {p:[], r:[]}
+  var reverseCache = {};   // 'am' | 'nz' -> {keyword: [[fi,wi],...]}
+  var pending = {};        // fileIdx -> promise
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  function esc(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function isKannada(s) { return /[\u0C80-\u0CFF]/.test(s); }
+  // Fold scholarly romanization to plain ASCII: nīru -> niru, taŋgi -> tangi.
+  function fold(s) {
+    return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .replace(/ŋ/g, 'n').replace(/ř/g, 'r').replace(/ł/g, 'l');
+  }
+  // Common romanized spellings use doubled vowels (neeru, bhoomi) while the
+  // dictionary uses macrons (nīru, bhūmi). Try the variants: ee->i, aa->a,
+  // oo->u and oo->o, so "neeru" finds "nīru".
+  function variants(q) {
+    var subs = [['ee', 'i'], ['aa', 'a'], ['oo', 'u'], ['oo', 'o']];
+    var out = [q];
+    subs.forEach(function (s) {
+      out.slice().forEach(function (v) {
+        if (v.indexOf(s[0]) !== -1) {
+          var nv = v.split(s[0]).join(s[1]);
+          if (out.indexOf(nv) === -1) out.push(nv);
+        }
+      });
+    });
+    return out.slice(0, 8);
+  }
+  function posLabel(t) {
+    return (typeof t === 'number') ? (MANIFEST.types[t] || '') : String(t);
+  }
+  function commonSlug(kn) {
+    for (var i = 0; i < COMMON.length; i++) if (COMMON[i].kn === kn) return COMMON[i].slug;
+    return null;
+  }
+
+  function loadFile(fi) {
+    if (cache[fi]) return Promise.resolve(cache[fi]);
+    if (pending[fi]) return pending[fi];
+    pending[fi] = fetch(DATA + MANIFEST.files[fi].file).then(function (r) {
+      if (!r.ok) throw new Error('load failed');
+      return r.json();
+    }).then(function (words) { cache[fi] = words; return words; });
+    return pending[fi];
+  }
+  function loadPhone() {
+    if (phoneCache) return Promise.resolve(phoneCache);
+    return fetch(DATA + 'phone.json').then(function (r) { return r.json(); })
+      .then(function (j) { phoneCache = j; return j; });
+  }
+  function loadReverse(lq) {
+    var half = lq.charAt(0) <= 'm' ? 'am' : 'nz';
+    if (reverseCache[half]) return Promise.resolve(reverseCache[half]);
+    return fetch(DATA + 'reverse-' + half + '.json').then(function (r) { return r.json(); })
+      .then(function (j) { reverseCache[half] = j; return j; });
+  }
+  // resolve [[fileIdx, wordIdx], ...] -> [{w, phone, defs, fi, wi}]
+  function resolveRefs(refs) {
+    var byFile = {};
+    refs.forEach(function (ref) {
+      (byFile[ref[0]] = byFile[ref[0]] || []).push(ref[1]);
+    });
+    var jobs = Object.keys(byFile).map(function (fi) {
+      return loadFile(+fi).then(function (words) {
+        return byFile[fi].map(function (wi) {
+          var e = words[wi];
+          return e ? { w: e[0], phone: e[1], defs: e[2], fi: +fi, wi: wi } : null;
+        }).filter(Boolean);
+      });
+    });
+    return Promise.all(jobs).then(function (groups) {
+      var out = [];
+      groups.forEach(function (g) { out = out.concat(g); });
+      return out;
+    });
+  }
+  function defsHtml(defs, max) {
+    var n = Math.min(defs.length, max || 2);
+    var h = '';
+    for (var i = 0; i < n; i++) {
+      h += '<p class="r-def"><span class="pos">' + esc(posLabel(defs[i][0])) + '</span>' +
+        esc(defs[i][1]) + '</p>';
+    }
+    if (defs.length > n) h += '<p class="r-more">+' + (defs.length - n) + ' more meaning' +
+      (defs.length - n > 1 ? 's' : '') + '</p>';
+    return h;
+  }
+  function resultHtml(e) {
+    var slug = commonSlug(e.w);
+    var word = slug
+      ? '<a href="words/' + slug + '.html">' + esc(e.w) + '</a>'
+      : esc(e.w);
+    return '<div class="result"><div><span class="r-word">' + word + '</span>' +
+      (e.phone ? '<span class="r-phone">' + esc(e.phone) + '</span>' : '') + '</div>' +
+      defsHtml(e.defs, 2) + '</div>';
+  }
+  function renderGroups(groups) {
+    var box = $('results');
+    if (!box) return;
+    var h = '';
+    groups.forEach(function (g) {
+      if (!g.items.length) return;
+      h += '<div class="result-group"><h3>' + esc(g.title) + '</h3>' +
+        g.items.map(resultHtml).join('') + '</div>';
+    });
+    box.innerHTML = h || '<p class="muted">No matches found. Try another spelling — for example, type the word in Kannada script.</p>';
+  }
+  function binaryPrefix(arr, q) {
+    var lo = 0, hi = arr.length;
+    while (lo < hi) { var mid = (lo + hi) >> 1; if (arr[mid] < q) lo = mid + 1; else hi = mid; }
+    return lo;
+  }
+
+  function search(q) {
+    q = (q || '').trim();
+    var box = $('results');
+    if (!box) return;
+    if (!q) { box.innerHTML = ''; return; }
+    box.innerHTML = '<p class="muted">Searching…</p>';
+    if (isKannada(q)) {
+      var head = q.charAt(0);
+      var fi = MANIFEST.heads[head];
+      if (fi === undefined) { box.innerHTML = '<p class="muted">No words start with that letter.</p>'; return; }
+      loadFile(fi).then(function (words) {
+        var exact = [], pref = [], contains = [];
+        for (var i = 0; i < words.length; i++) {
+          var w = words[i][0];
+          if (w === q) exact.push(i);
+          else if (w.indexOf(q) === 0) pref.push(i);
+          else if (w.indexOf(q) !== -1) contains.push(i);
+          if (exact.length + pref.length >= 20) break;
+        }
+        var idx = exact.concat(pref, contains).slice(0, 20);
+        var items = idx.map(function (wi) {
+          var e = words[wi]; return { w: e[0], phone: e[1], defs: e[2] };
+        });
+        renderGroups([{ title: 'Kannada → English', items: items }]);
+      }).catch(function () { box.innerHTML = '<p class="muted">Could not load dictionary data. Please try again.</p>'; });
+      return;
+    }
+    var lq = fold(q);
+    // Latin input: romanized Kannada AND English, in parallel.
+    var phoneJob = loadPhone().then(function (ph) {
+      var refs = [], seen = {};
+      variants(lq).forEach(function (vq) {
+        var start = binaryPrefix(ph.p, vq);
+        for (var i = start; i < ph.p.length && ph.p[i].indexOf(vq) === 0 && refs.length < 20; i++) {
+          var r = ph.r[i];
+          var list = Array.isArray(r) ? r : [r];
+          list.forEach(function (v) {
+            if (!seen[v]) { seen[v] = true; refs.push([Math.floor(v / 100000), v % 100000]); }
+          });
+        }
+      });
+      return resolveRefs(refs);
+    }).catch(function () { return []; });
+    var engJob = loadReverse(lq).then(function (rev) {
+      var keys = Object.keys(rev).filter(function (k) { return k.indexOf(lq) === 0; });
+      keys.sort(function (a, b) { return a.length - b.length || (a < b ? -1 : 1); });
+      var refs = [], seen = {};
+      keys.slice(0, 8).forEach(function (k) {
+        rev[k].forEach(function (ref) {
+          var key = ref[0] + ':' + ref[1];
+          if (!seen[key] && refs.length < 20) { seen[key] = true; refs.push(ref); }
+        });
+      });
+      return resolveRefs(refs);
+    }).catch(function () { return []; });
+    Promise.all([phoneJob, engJob]).then(function (res) {
+      renderGroups([
+        { title: 'Romanized Kannada → English', items: res[0] },
+        { title: 'English → Kannada', items: res[1] }
+      ]);
+    });
+  }
+
+  // ---- browse by letter ----
+  var browseState = { fi: null, words: [], shown: 0 };
+  function buildLetters() {
+    var box = $('letters');
+    if (!box) return;
+    var heads = Object.keys(MANIFEST.heads);
+    heads.sort(function (a, b) {
+      var ia = ORDER.indexOf(a), ib = ORDER.indexOf(b);
+      return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib);
+    });
+    box.innerHTML = heads.map(function (h) {
+      var n = MANIFEST.headCounts[h] || 0;
+      return '<button type="button" class="letter-btn" data-head="' + esc(h) + '">' + esc(h) +
+        '<small>' + (n >= 1000 ? (n / 1000).toFixed(1) + 'k' : n) + '</small></button>';
+    }).join('');
+    box.addEventListener('click', function (ev) {
+      var btn = ev.target.closest('.letter-btn');
+      if (btn) browseLetter(btn.getAttribute('data-head'), btn);
+    });
+  }
+  function browseLetter(head, btn) {
+    var box = $('browse-results');
+    var fi = MANIFEST.heads[head];
+    document.querySelectorAll('.letter-btn').forEach(function (b) { b.classList.remove('active'); });
+    if (btn) btn.classList.add('active');
+    box.innerHTML = '<p class="muted">Loading words starting with ' + esc(head) + '…</p>';
+    loadFile(fi).then(function (words) {
+      browseState = { fi: fi, words: words, shown: 0, head: head };
+      renderBrowse(true);
+    });
+  }
+  function renderBrowse(reset) {
+    var box = $('browse-results');
+    var st = browseState;
+    var per = 100;
+    if (reset) { box.innerHTML = ''; st.shown = 0; }
+    var end = Math.min(st.words.length, st.shown + per);
+    var h = '';
+    for (var i = st.shown; i < end; i++) {
+      (function (wi) {
+        var e = st.words[wi];
+        h += '<div class="browse-word" data-wi="' + wi + '"><span class="b-kn">' + esc(e[0]) + '</span>' +
+          '<span class="b-ph">' + esc(e[1] || '') + '</span></div>';
+      })(i);
+    }
+    box.insertAdjacentHTML('beforeend', h);
+    st.shown = end;
+    var more = box.querySelector('.more-btn');
+    if (more) more.remove();
+    if (st.shown < st.words.length) {
+      box.insertAdjacentHTML('beforeend',
+        '<button type="button" class="more-btn">Show more (' +
+        (st.words.length - st.shown).toLocaleString('en-IN') + ' remaining)</button>');
+      box.querySelector('.more-btn').addEventListener('click', function () { renderBrowse(false); });
+    }
+  }
+  function bindBrowseExpand() {
+    var box = $('browse-results');
+    if (!box) return;
+    box.addEventListener('click', function (ev) {
+      var row = ev.target.closest('.browse-word');
+      if (!row || ev.target.closest('.more-btn')) return;
+      var next = row.nextElementSibling;
+      if (next && next.classList.contains('browse-defs')) { next.remove(); return; }
+      var e = browseState.words[+row.getAttribute('data-wi')];
+      var div = document.createElement('div');
+      div.className = 'browse-defs';
+      div.innerHTML = '<ol>' + e[2].slice(0, 5).map(function (d) {
+        return '<li><span class="pos">' + esc(posLabel(d[0])) + '</span> ' + esc(d[1]) + '</li>';
+      }).join('') + '</ol>' + (e[2].length > 5 ? '<p class="r-more">+' + (e[2].length - 5) + ' more meanings</p>' : '');
+      row.after(div);
+    });
+  }
+
+  // ---- word of the day ----
+  function wordOfDay() {
+    var box = $('word-of-day');
+    if (!box || !COMMON.length) return;
+    var now = new Date();
+    var doy = Math.floor((now - new Date(now.getFullYear(), 0, 0)) / 86400000);
+    var w = COMMON[doy % COMMON.length];
+    box.innerHTML = '<div class="wod-card"><p class="eyebrow">Word of the day</p>' +
+      '<div class="wod-kn">' + esc(w.kn) + '</div>' +
+      '<p class="wod-en">' + esc(w.en) + '</p>' +
+      '<a class="btn" href="words/' + w.slug + '.html">See meanings &amp; translations</a></div>';
+  }
+
+  // ---- wire up ----
+  function init() {
+    var input = $('q');
+    if (input) {
+      var t = null;
+      input.addEventListener('input', function () {
+        clearTimeout(t);
+        t = setTimeout(function () { search(input.value); }, 250);
+      });
+      $('go').addEventListener('click', function () { search(input.value); });
+      input.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') search(input.value);
+      });
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('q');
+      if (q) { input.value = q; search(q); }
+    }
+    buildLetters();
+    bindBrowseExpand();
+    wordOfDay();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
