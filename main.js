@@ -95,8 +95,7 @@
       h += '<p class="r-def"><span class="pos">' + esc(posLabel(defs[i][0])) + '</span>' +
         esc(defs[i][1]) + '</p>';
     }
-    if (defs.length > n) h += '<p class="r-more">+' + (defs.length - n) + ' more meaning' +
-      (defs.length - n > 1 ? 's' : '') + '</p>';
+    if (defs.length > n) h += '<p class="r-more">+' + (defs.length - n) + ' ಇನ್ನಷ್ಟು ಅರ್ಥಗಳು</p>';
     return h;
   }
   function resultHtml(e) {
@@ -117,7 +116,7 @@
       h += '<div class="result-group"><h3>' + esc(g.title) + '</h3>' +
         g.items.map(resultHtml).join('') + '</div>';
     });
-    box.innerHTML = h || '<p class="muted">No matches found. Try another spelling — for example, type the word in Kannada script.</p>';
+    box.innerHTML = h || '<p class="muted">ಯಾವುದೂ ಸಿಗಲಿಲ್ಲ. ಬೇರೆ ಸ್ಪೆಲ್ಲಿಂಗ್ ಪ್ರಯತ್ನಿಸಿ — ಉದಾಹರಣೆಗೆ, ಪದವನ್ನು ಕನ್ನಡ ಲಿಪಿಯಲ್ಲಿ ಟೈಪ್ ಮಾಡಿ. &middot; No matches found. Try another spelling.</p>';
   }
   function binaryPrefix(arr, q) {
     var lo = 0, hi = arr.length;
@@ -130,11 +129,11 @@
     var box = $('results');
     if (!box) return;
     if (!q) { box.innerHTML = ''; return; }
-    box.innerHTML = '<p class="muted">Searching…</p>';
+    box.innerHTML = '<p class="muted">ಹುಡುಕುತ್ತಿದ್ದೇನೆ…</p>';
     if (isKannada(q)) {
       var head = q.charAt(0);
       var fi = MANIFEST.heads[head];
-      if (fi === undefined) { box.innerHTML = '<p class="muted">No words start with that letter.</p>'; return; }
+      if (fi === undefined) { box.innerHTML = '<p class="muted">ಆ ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುವ ಪದಗಳಿಲ್ಲ.</p>'; return; }
       loadFile(fi).then(function (words) {
         var exact = [], pref = [], contains = [];
         for (var i = 0; i < words.length; i++) {
@@ -148,8 +147,8 @@
         var items = idx.map(function (wi) {
           var e = words[wi]; return { w: e[0], phone: e[1], defs: e[2] };
         });
-        renderGroups([{ title: 'Kannada → English', items: items }]);
-      }).catch(function () { box.innerHTML = '<p class="muted">Could not load dictionary data. Please try again.</p>'; });
+        renderGroups([{ title: 'ಕನ್ನಡ → ಇಂಗ್ಲಿಷ್', items: items }]);
+      }).catch(function () { box.innerHTML = '<p class="muted">ನಿಘಂಟಿನ ಮಾಹಿತಿ load ಆಗಲಿಲ್ಲ. ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ. &middot; Could not load dictionary data. Please try again.</p>'; });
       return;
     }
     var lq = fold(q);
@@ -182,8 +181,8 @@
     }).catch(function () { return []; });
     Promise.all([phoneJob, engJob]).then(function (res) {
       renderGroups([
-        { title: 'Romanized Kannada → English', items: res[0] },
-        { title: 'English → Kannada', items: res[1] }
+        { title: 'ರೋಮನ್ ಕನ್ನಡ → ಇಂಗ್ಲಿಷ್', items: res[0] },
+        { title: 'ಇಂಗ್ಲಿಷ್ → ಕನ್ನಡ', items: res[1] }
       ]);
     });
   }
@@ -213,7 +212,7 @@
     var fi = MANIFEST.heads[head];
     document.querySelectorAll('.letter-btn').forEach(function (b) { b.classList.remove('active'); });
     if (btn) btn.classList.add('active');
-    box.innerHTML = '<p class="muted">Loading words starting with ' + esc(head) + '…</p>';
+    box.innerHTML = '<p class="muted">' + esc(head) + ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುವ ಪದಗಳು load ಆಗುತ್ತಿವೆ…</p>';
     loadFile(fi).then(function (words) {
       browseState = { fi: fi, words: words, shown: 0, head: head };
       renderBrowse(true);
@@ -239,8 +238,8 @@
     if (more) more.remove();
     if (st.shown < st.words.length) {
       box.insertAdjacentHTML('beforeend',
-        '<button type="button" class="more-btn">Show more (' +
-        (st.words.length - st.shown).toLocaleString('en-IN') + ' remaining)</button>');
+        '<button type="button" class="more-btn">ಇನ್ನಷ್ಟು ತೋರಿಸಿ (' +
+        (st.words.length - st.shown).toLocaleString('en-IN') + ' ಬಾಕಿ)</button>');
       box.querySelector('.more-btn').addEventListener('click', function () { renderBrowse(false); });
     }
   }
@@ -257,7 +256,7 @@
       div.className = 'browse-defs';
       div.innerHTML = '<ol>' + e[2].slice(0, 5).map(function (d) {
         return '<li><span class="pos">' + esc(posLabel(d[0])) + '</span> ' + esc(d[1]) + '</li>';
-      }).join('') + '</ol>' + (e[2].length > 5 ? '<p class="r-more">+' + (e[2].length - 5) + ' more meanings</p>' : '');
+      }).join('') + '</ol>' + (e[2].length > 5 ? '<p class="r-more">+' + (e[2].length - 5) + ' ಇನ್ನಷ್ಟು ಅರ್ಥಗಳು</p>' : '');
       row.after(div);
     });
   }
@@ -269,10 +268,10 @@
     var now = new Date();
     var doy = Math.floor((now - new Date(now.getFullYear(), 0, 0)) / 86400000);
     var w = COMMON[doy % COMMON.length];
-    box.innerHTML = '<div class="wod-card"><p class="eyebrow">Word of the day</p>' +
+    box.innerHTML = '<div class="wod-card"><p class="eyebrow">ಇಂದಿನ ಪದ</p>' +
       '<div class="wod-kn">' + esc(w.kn) + '</div>' +
       '<p class="wod-en">' + esc(w.en) + '</p>' +
-      '<a class="btn" href="words/' + w.slug + '.html">See meanings &amp; translations</a></div>';
+      '<a class="btn" href="words/' + w.slug + '.html">ಅರ್ಥಗಳು ಮತ್ತು ಅನುವಾದಗಳು ನೋಡಿ</a></div>';
   }
 
   // ---- wire up ----
