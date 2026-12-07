@@ -206,3 +206,10 @@ footer { border-top: 1px solid var(--border-subtle); padding: 40px 0 48px; margi
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Cross-link card (poetry site) */
+.xlink-card { max-width: 720px; margin: 0 auto; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px 30px; text-align: center; }
+.xlink-card h2 { margin-bottom: 8px; }
+.xlink-card p { color: var(--muted); margin-bottom: 16px; }
+.xlink-card .xlink-btn { display: inline-block; background: var(--primary); color: var(--primary-fg); font-weight: 700; padding: 11px 22px; border-radius: var(--radius-btn); }
+.xlink-card .xlink-btn:hover { background: var(--primary-dark); text-decoration: none; }
