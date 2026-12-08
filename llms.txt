@@ -1,6 +1,6 @@
 # Kannada Dictionary (ಕನ್ನಡ ನಿಘಂಟು)
 
-> Free online Kannada–English dictionary with nearly 140,000 Kannada words and 247,000+ English definitions. Search in Kannada script, roman letters, or English. About 120 common words also have Hindi, Tamil, Telugu and Malayalam translations (approximate, via English).
+> Free online Kannada–English dictionary with nearly 140,000 Kannada words and 247,000+ English definitions. Search in Kannada script, roman letters, or English. 139 common words also have Hindi, Tamil, Telugu and Malayalam translations (approximate, via English).
 
 - Home: https://avigyani.com/kannada-dictionary/
 - About & sources: https://avigyani.com/kannada-dictionary/about.html
@@ -128,6 +128,25 @@
 - ನಿನ್ನೆ (ninne) — yesterday: https://avigyani.com/kannada-dictionary/words/ninne.html
 - ಈಗ (īga) — now: https://avigyani.com/kannada-dictionary/words/iga.html
 - ಸಮಯ (samaya) — time: https://avigyani.com/kannada-dictionary/words/samaya.html
+- ಪ್ರೀತಿ (prīti) — love: https://avigyani.com/kannada-dictionary/words/priti.html
+- ಸಂತೋಷ (santōṣa) — happiness: https://avigyani.com/kannada-dictionary/words/santosa.html
+- ದುಃಖ (duhkha) — sorrow: https://avigyani.com/kannada-dictionary/words/duhkha.html
+- ಸ್ನೇಹ (snēha) — friendship: https://avigyani.com/kannada-dictionary/words/sneha.html
+- ಶಾಂತಿ (śanti) — peace: https://avigyani.com/kannada-dictionary/words/santi.html
+- ನಗು (nagu) — smile: https://avigyani.com/kannada-dictionary/words/nagu.html
+- ಸುಂದರ (sundara) — beautiful: https://avigyani.com/kannada-dictionary/words/sundara.html
+- ಸತ್ಯ (satya) — truth: https://avigyani.com/kannada-dictionary/words/satya.html
+- ಒಳ್ಳೆ (oḷḷe) — good: https://avigyani.com/kannada-dictionary/words/olle.html
+- ಕೆಟ್ಟ (keṭṭa) — bad: https://avigyani.com/kannada-dictionary/words/ketta.html
+- ಜೀವನ (jīvana) — life: https://avigyani.com/kannada-dictionary/words/jivana.html
+- ಹಣ (haṇa) — money: https://avigyani.com/kannada-dictionary/words/hana.html
+- ಕೆಲಸ (kelasa) — work: https://avigyani.com/kannada-dictionary/words/kelasa.html
+- ಶಾಲೆ (śale) — school: https://avigyani.com/kannada-dictionary/words/sale.html
+- ಆರೋಗ್ಯ (ārōgya) — health: https://avigyani.com/kannada-dictionary/words/arogya.html
+- ಕನಸು (kanasu) — dream: https://avigyani.com/kannada-dictionary/words/kanasu.html
+- ಬೆಳಕು (beḷaku) — light: https://avigyani.com/kannada-dictionary/words/belaku.html
+- ಕತ್ತಲು (kattalu) — darkness: https://avigyani.com/kannada-dictionary/words/kattalu.html
+- ಲೋಕ (lōka) — world: https://avigyani.com/kannada-dictionary/words/loka.html
 
 ## Data
 
