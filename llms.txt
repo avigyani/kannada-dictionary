@@ -1,6 +1,6 @@
 # Kannada Dictionary (ಕನ್ನಡ ನಿಘಂಟು)
 
-> Free online Kannada–English dictionary with 139,991 Kannada words and 247,643 English definitions. Search in Kannada script, roman letters, or English. 239 common words also have Hindi, Tamil, Telugu and Malayalam translations (approximate, via English).
+> Free online Kannada–English dictionary with 139,991 Kannada words and 247,643 English definitions. Search in Kannada script, roman letters, or English. 277 common-word pages, many with Hindi, Tamil, Telugu and Malayalam translations (approximate, via English).
 
 - Home: https://avigyani.com/kannada-dictionary/
 - About & sources: https://avigyani.com/kannada-dictionary/about.html
@@ -247,6 +247,45 @@
 - ಹಳೆಯ (haḷeya) — old: https://avigyani.com/kannada-dictionary/words/haleya.html
 - ವೇಗ (vēga) — speed: https://avigyani.com/kannada-dictionary/words/vega.html
 - ಹಾಡು (hāḍu) — song: https://avigyani.com/kannada-dictionary/words/hadu.html
+
+- ಅತ್ತೆ (atte) — aunt: https://avigyani.com/kannada-dictionary/words/atte.html
+- ಮಾವ (māva) — maternal uncle: https://avigyani.com/kannada-dictionary/words/mava.html
+- ಚಿಕ್ಕಪ್ಪ (cikkappa) — father's younger brother: https://avigyani.com/kannada-dictionary/words/chikkappa.html
+- ದೊಡ್ಡಪ್ಪ (doḍḍappa) — father's elder brother: https://avigyani.com/kannada-dictionary/words/doddappa.html
+- ಚಿಕ್ಕಮ್ಮ (cikkamma) — mother's younger sister: https://avigyani.com/kannada-dictionary/words/chikkamma.html
+- ದೊಡ್ಡಮ್ಮ (doḍḍamma) — mother's elder sister: https://avigyani.com/kannada-dictionary/words/doddamma.html
+- ಸೊಸೆ (sose) — daughter-in-law: https://avigyani.com/kannada-dictionary/words/sose.html
+- ಅಳಿಯ (aḷiya) — son-in-law: https://avigyani.com/kannada-dictionary/words/aliya.html
+- ನಾದಿನಿ (nādini) — husband's younger sister: https://avigyani.com/kannada-dictionary/words/nadini.html
+- ಭಾವ (bhāva) — elder sister's husband: https://avigyani.com/kannada-dictionary/words/bhava.html
+- ಅತ್ತಿಗೆ (attige) — elder brother's wife: https://avigyani.com/kannada-dictionary/words/attige.html
+- ಮೈದುನ (maiduna) — wife's younger brother: https://avigyani.com/kannada-dictionary/words/maiduna.html
+- ತಂದೆ (tande) — father: https://avigyani.com/kannada-dictionary/words/tande.html
+- ತಾಯಿ (tāyi) — mother: https://avigyani.com/kannada-dictionary/words/tayi.html
+- ಮಕ್ಕಳು (makkaḷu) — children: https://avigyani.com/kannada-dictionary/words/makkalu.html
+- ಮೊಮ್ಮಗ (mommaga) — grandson: https://avigyani.com/kannada-dictionary/words/mommaga.html
+- ಮೊಮ್ಮಗಳು (mommagaḷu) — granddaughter: https://avigyani.com/kannada-dictionary/words/mommagalu.html
+- ಸಹೋದರ (sahōdara) — brother: https://avigyani.com/kannada-dictionary/words/sahodara.html
+- ಸಹೋದರಿ (sahōdari) — sister: https://avigyani.com/kannada-dictionary/words/sahodari.html
+- ಪತಿ (pati) — husband: https://avigyani.com/kannada-dictionary/words/pati.html
+- ಪತ್ನಿ (patni) — wife: https://avigyani.com/kannada-dictionary/words/patni.html
+- ಮದುವೆ (maduve) — marriage: https://avigyani.com/kannada-dictionary/words/maduve.html
+- ಸಂಬಂಧ (sambandha) — relation: https://avigyani.com/kannada-dictionary/words/sambandha.html
+- ಹುಡುಗ (huḍuga) — boy: https://avigyani.com/kannada-dictionary/words/huduga.html
+- ಹುಡುಗಿ (huḍugi) — girl: https://avigyani.com/kannada-dictionary/words/hudugi.html
+- ವಧು (vadhu) — bride: https://avigyani.com/kannada-dictionary/words/vadhu.html
+- ಅತ್ತೆಮನೆ (attemane) — mother-in-law's house: https://avigyani.com/kannada-dictionary/words/attemane.html
+- ಗೆಳೆಯ (geḷeya) — friend: https://avigyani.com/kannada-dictionary/words/geleya.html
+- ಗೆಳತಿ (geḷati) — female friend: https://avigyani.com/kannada-dictionary/words/gelati.html
+- ಸ್ನೇಹಿತೆ (snēhite) — female friend: https://avigyani.com/kannada-dictionary/words/snehite.html
+- ಮುತ್ತಜ್ಜ (muttajja) — great-grandfather: https://avigyani.com/kannada-dictionary/words/muttajja.html
+- ಮುತ್ತಜ್ಜಿ (muttajji) — great-grandmother: https://avigyani.com/kannada-dictionary/words/muttajji.html
+- ಶಿಶು (śiśu) — baby: https://avigyani.com/kannada-dictionary/words/shishu.html
+- ಬಂಧು (bandhu) — relative: https://avigyani.com/kannada-dictionary/words/bandhu.html
+- ದಂಪತಿ (dampati) — couple: https://avigyani.com/kannada-dictionary/words/dampati.html
+- ಮಲತಾಯಿ (mala tāyi) — stepmother: https://avigyani.com/kannada-dictionary/words/malatayi.html
+- ಮಲತಂದೆ (mala tande) — stepfather: https://avigyani.com/kannada-dictionary/words/malatande.html
+- ವಿಧವೆ (vidhave) — widow: https://avigyani.com/kannada-dictionary/words/vidhave.html
 
 ## Data
 
