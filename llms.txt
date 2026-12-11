@@ -1,6 +1,6 @@
 # Kannada Dictionary (ಕನ್ನಡ ನಿಘಂಟು)
 
-> Free online Kannada–English dictionary with nearly 140,000 Kannada words and 247,000+ English definitions. Search in Kannada script, roman letters, or English. 139 common words also have Hindi, Tamil, Telugu and Malayalam translations (approximate, via English).
+> Free online Kannada–English dictionary with 139,991 Kannada words and 247,643 English definitions. Search in Kannada script, roman letters, or English. 239 common words also have Hindi, Tamil, Telugu and Malayalam translations (approximate, via English).
 
 - Home: https://avigyani.com/kannada-dictionary/
 - About & sources: https://avigyani.com/kannada-dictionary/about.html
@@ -147,6 +147,106 @@
 - ಬೆಳಕು (beḷaku) — light: https://avigyani.com/kannada-dictionary/words/belaku.html
 - ಕತ್ತಲು (kattalu) — darkness: https://avigyani.com/kannada-dictionary/words/kattalu.html
 - ಲೋಕ (lōka) — world: https://avigyani.com/kannada-dictionary/words/loka.html
+- ವಿದ್ಯಾರ್ಥಿ (vidyārthi) — student: https://avigyani.com/kannada-dictionary/words/vidyarthi.html
+- ಶಿಕ್ಷಕ (śikṣaka) — teacher: https://avigyani.com/kannada-dictionary/words/siksaka.html
+- ಪರೀಕ್ಷೆ (parīkṣe) — examination: https://avigyani.com/kannada-dictionary/words/parikse.html
+- ಪಾಠ (pāṭha) — lesson: https://avigyani.com/kannada-dictionary/words/patha.html
+- ಪ್ರಶ್ನೆ (praśne) — question: https://avigyani.com/kannada-dictionary/words/prasne.html
+- ಉತ್ತರ (uttara) — answer: https://avigyani.com/kannada-dictionary/words/uttara.html
+- ಜ್ಞಾನ (jñāna) — knowledge: https://avigyani.com/kannada-dictionary/words/jnana.html
+- ಭಾಷೆ (bhāṣe) — language: https://avigyani.com/kannada-dictionary/words/bhase.html
+- ಪದ (pada) — word: https://avigyani.com/kannada-dictionary/words/pada.html
+- ವಾಕ್ಯ (vākya) — sentence: https://avigyani.com/kannada-dictionary/words/vakya.html
+- ಕಥೆ (kathe) — story: https://avigyani.com/kannada-dictionary/words/kathe.html
+- ಕವಿತೆ (kavite) — poem: https://avigyani.com/kannada-dictionary/words/kavite.html
+- ಗಣಿತ (gaṇita) — mathematics: https://avigyani.com/kannada-dictionary/words/ganita.html
+- ವಿಜ್ಞಾನ (vijṇāna) — science: https://avigyani.com/kannada-dictionary/words/vijnana.html
+- ಇತಿಹಾಸ (itihāsa) — history: https://avigyani.com/kannada-dictionary/words/itihasa.html
+- ವೈದ್ಯ (vaidya) — doctor: https://avigyani.com/kannada-dictionary/words/vaidya.html
+- ಆಸ್ಪತ್ರೆ (āspatre) — hospital: https://avigyani.com/kannada-dictionary/words/aspatre.html
+- ಔಷಧ (auṣadha) — medicine: https://avigyani.com/kannada-dictionary/words/ausadha.html
+- ಜ್ವರ (jvara) — fever: https://avigyani.com/kannada-dictionary/words/jvara.html
+- ನೋವು (nōvu) — pain: https://avigyani.com/kannada-dictionary/words/novu.html
+- ರೋಗ (rōga) — disease: https://avigyani.com/kannada-dictionary/words/roga.html
+- ರಕ್ತ (rakta) — blood: https://avigyani.com/kannada-dictionary/words/rakta.html
+- ಮೂಳೆ (mūḷe) — bone: https://avigyani.com/kannada-dictionary/words/mule.html
+- ಚಿಕಿತ್ಸೆ (cikitse) — treatment: https://avigyani.com/kannada-dictionary/words/cikitse.html
+- ಶಕ್ತಿ (śakti) — strength: https://avigyani.com/kannada-dictionary/words/sakti.html
+- ನಿದ್ದೆ (nidde) — sleep: https://avigyani.com/kannada-dictionary/words/nidde.html
+- ಹಸಿವು (hasivu) — hunger: https://avigyani.com/kannada-dictionary/words/hasivu.html
+- ಬಾಯಾರಿಕೆ (bāyārike) — thirst: https://avigyani.com/kannada-dictionary/words/bayarike.html
+- ಗಾಯ (gāya) — wound: https://avigyani.com/kannada-dictionary/words/gaya.html
+- ಕೆಮ್ಮು (kemmu) — cough: https://avigyani.com/kannada-dictionary/words/kemmu.html
+- ರಸ್ತೆ (raste) — road: https://avigyani.com/kannada-dictionary/words/raste.html
+- ರೈಲು (railu) — train: https://avigyani.com/kannada-dictionary/words/railu.html
+- ವಿಮಾನ (vimāna) — airplane: https://avigyani.com/kannada-dictionary/words/vimana.html
+- ನಗರ (nagara) — city: https://avigyani.com/kannada-dictionary/words/nagara.html
+- ಹಳ್ಳಿ (haḷḷi) — village: https://avigyani.com/kannada-dictionary/words/halli.html
+- ಮಾರುಕಟ್ಟೆ (mārukaṭṭe) — market: https://avigyani.com/kannada-dictionary/words/marukatte.html
+- ಅಂಗಡಿ (aŋgaḍi) — shop: https://avigyani.com/kannada-dictionary/words/angadi.html
+- ಬೆಲೆ (bele) — price: https://avigyani.com/kannada-dictionary/words/bele.html
+- ಪ್ರಯಾಣ (prayāṇa) — journey: https://avigyani.com/kannada-dictionary/words/prayana.html
+- ಸೇತುವೆ (sētuve) — bridge: https://avigyani.com/kannada-dictionary/words/setuve.html
+- ನಿಲ್ದಾಣ (nildāṇa) — station: https://avigyani.com/kannada-dictionary/words/nildana.html
+- ದಿಕ್ಕು (dikku) — direction: https://avigyani.com/kannada-dictionary/words/dikku.html
+- ದಕ್ಷಿಣ (dakṣiṇa) — south: https://avigyani.com/kannada-dictionary/words/daksina.html
+- ಪೂರ್ವ (pūrva) — east: https://avigyani.com/kannada-dictionary/words/purva.html
+- ಪಶ್ಚಿಮ (paścima) — west: https://avigyani.com/kannada-dictionary/words/pascima.html
+- ದೂರ (dūra) — distance: https://avigyani.com/kannada-dictionary/words/dura.html
+- ಹತ್ತಿರ (hattira) — near: https://avigyani.com/kannada-dictionary/words/hattira.html
+- ನಕ್ಷೆ (nakṣe) — map: https://avigyani.com/kannada-dictionary/words/nakse.html
+- ಕಚೇರಿ (kacēri) — office: https://avigyani.com/kannada-dictionary/words/kaceri.html
+- ಸಂಬಳ (sambaḷa) — salary: https://avigyani.com/kannada-dictionary/words/sambala.html
+- ಸಾಲ (sāla) — loan: https://avigyani.com/kannada-dictionary/words/sala.html
+- ಬಡ್ಡಿ (baḍḍi) — interest: https://avigyani.com/kannada-dictionary/words/baddi.html
+- ಲಾಭ (lābha) — profit: https://avigyani.com/kannada-dictionary/words/labha.html
+- ನಷ್ಟ (naṣṭa) — loss: https://avigyani.com/kannada-dictionary/words/nasta.html
+- ವ್ಯಾಪಾರ (vyāpāra) — business: https://avigyani.com/kannada-dictionary/words/vyapara.html
+- ರೈತ (raita) — farmer: https://avigyani.com/kannada-dictionary/words/raita.html
+- ಕಾರ್ಮಿಕ (kārmika) — worker: https://avigyani.com/kannada-dictionary/words/karmika.html
+- ಉದ್ಯೋಗ (udyōga) — job: https://avigyani.com/kannada-dictionary/words/udyoga.html
+- ತೆರಿಗೆ (terige) — tax: https://avigyani.com/kannada-dictionary/words/terige.html
+- ಬಾಡಿಗೆ (bāḍige) — rent: https://avigyani.com/kannada-dictionary/words/badige.html
+- ಖರ್ಚು (kharcu) — expense: https://avigyani.com/kannada-dictionary/words/kharcu.html
+- ಉಳಿತಾಯ (uḷitāya) — savings: https://avigyani.com/kannada-dictionary/words/ulitaya.html
+- ಗ್ರಾಹಕ (grāhaka) — customer: https://avigyani.com/kannada-dictionary/words/grahaka.html
+- ಬಟ್ಟೆ (baṭṭe) — cloth: https://avigyani.com/kannada-dictionary/words/batte.html
+- ಅಂಗಿ (aŋgi) — shirt: https://avigyani.com/kannada-dictionary/words/angi.html
+- ಸೀರೆ (sīre) — saree: https://avigyani.com/kannada-dictionary/words/sire.html
+- ಚಪ್ಪಲಿ (cappali) — slipper: https://avigyani.com/kannada-dictionary/words/cappali.html
+- ಚೀಲ (cīla) — bag: https://avigyani.com/kannada-dictionary/words/cila.html
+- ಕಾಗದ (kāgada) — paper: https://avigyani.com/kannada-dictionary/words/kagada.html
+- ಪಾತ್ರೆ (pātre) — vessel: https://avigyani.com/kannada-dictionary/words/patre.html
+- ಚಮಚ (camaca) — spoon: https://avigyani.com/kannada-dictionary/words/camaca.html
+- ತಟ್ಟೆ (taṭṭe) — plate: https://avigyani.com/kannada-dictionary/words/tatte.html
+- ಲೋಟ (lōṭa) — tumbler: https://avigyani.com/kannada-dictionary/words/lota.html
+- ಕಂಬಳಿ (kambaḷi) — blanket: https://avigyani.com/kannada-dictionary/words/kambali.html
+- ಸಾಬೂನು (sābūnu) — soap: https://avigyani.com/kannada-dictionary/words/sabunu.html
+- ನಾಯಿ (nāyi) — dog: https://avigyani.com/kannada-dictionary/words/nayi.html
+- ಬೆಕ್ಕು (bekku) — cat: https://avigyani.com/kannada-dictionary/words/bekku.html
+- ಹಸು (hasu) — cow: https://avigyani.com/kannada-dictionary/words/hasu.html
+- ಕುದುರೆ (kudure) — horse: https://avigyani.com/kannada-dictionary/words/kudure.html
+- ಆನೆ (āne) — elephant: https://avigyani.com/kannada-dictionary/words/ane.html
+- ಹುಲಿ (huli) — tiger: https://avigyani.com/kannada-dictionary/words/huli.html
+- ಸಿಂಹ (simha) — lion: https://avigyani.com/kannada-dictionary/words/simha.html
+- ಹಕ್ಕಿ (hakki) — bird: https://avigyani.com/kannada-dictionary/words/hakki.html
+- ಹಾವು (hāvu) — snake: https://avigyani.com/kannada-dictionary/words/havu.html
+- ಕೋತಿ (kōti) — monkey: https://avigyani.com/kannada-dictionary/words/koti.html
+- ಭಯ (bhaya) — fear: https://avigyani.com/kannada-dictionary/words/bhaya.html
+- ಕೋಪ (kōpa) — anger: https://avigyani.com/kannada-dictionary/words/kopa.html
+- ಧೈರ್ಯ (dhairya) — courage: https://avigyani.com/kannada-dictionary/words/dhairya.html
+- ನಂಬಿಕೆ (nambike) — trust: https://avigyani.com/kannada-dictionary/words/nambike.html
+- ಆಸೆ (āse) — desire: https://avigyani.com/kannada-dictionary/words/ase.html
+- ನೆನಪು (nenapu) — memory: https://avigyani.com/kannada-dictionary/words/nenapu.html
+- ಸುಖ (sukha) — comfort: https://avigyani.com/kannada-dictionary/words/sukha.html
+- ಕಷ್ಟ (kaṣṭa) — difficulty: https://avigyani.com/kannada-dictionary/words/kasta.html
+- ಸುಲಭ (sulabha) — easy: https://avigyani.com/kannada-dictionary/words/sulabha.html
+- ದೊಡ್ಡ (doḍḍa) — big: https://avigyani.com/kannada-dictionary/words/dodda.html
+- ಚಿಕ್ಕ (cikka) — small: https://avigyani.com/kannada-dictionary/words/cikka.html
+- ಹೊಸ (hosa) — new: https://avigyani.com/kannada-dictionary/words/hosa.html
+- ಹಳೆಯ (haḷeya) — old: https://avigyani.com/kannada-dictionary/words/haleya.html
+- ವೇಗ (vēga) — speed: https://avigyani.com/kannada-dictionary/words/vega.html
+- ಹಾಡು (hāḍu) — song: https://avigyani.com/kannada-dictionary/words/hadu.html
 
 ## Data
 
