@@ -11,8 +11,8 @@
   --border: rgba(198, 40, 40, 0.28);
   --border-subtle: rgba(93, 64, 28, 0.14);
   --text: #212121;
-  --muted: rgba(33, 33, 33, 0.62);
-  --muted-2: rgba(33, 33, 33, 0.42);
+  --muted: rgba(33, 33, 33, 0.70);
+  --muted-2: rgba(33, 33, 33, 0.68);
   --primary: #C62828;
   --primary-fg: #FFFFFF;
   --primary-dark: #B71C1C;
@@ -76,7 +76,7 @@ section { padding: 64px 0; border-top: 1px solid var(--border-subtle); }
 .logo-mark {
   width: 30px; height: 30px; border-radius: 8px; background: var(--primary);
   display: inline-flex; align-items: center; justify-content: center;
-  font-size: 0.95rem; color: var(--gold); flex: none;
+  font-size: 0.95rem; color: #FFFFFF; flex: none;
 }
 .logo-sub { color: var(--muted); font-weight: 500; font-size: 0.85rem; }
 .nav-links { display: flex; gap: 4px; align-items: center; }
@@ -121,7 +121,8 @@ section { padding: 64px 0; border-top: 1px solid var(--border-subtle); }
 .result .r-def .pos { color: var(--primary); font-family: var(--mono); font-size: 0.72rem; border: 1px solid rgba(198, 40, 40, 0.35); border-radius: 999px; padding: 1px 8px; margin-right: 6px; }
 .result .r-more { font-size: 0.85rem; color: var(--muted); }
 /* Letter browse */
-.letters { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 28px; }
+.letters { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 28px; min-height: 150px; align-content: flex-start; }
+#word-of-day { min-height: 248px; }
 .letter-btn {
   min-width: 52px; padding: 10px 8px; text-align: center; cursor: pointer;
   background: var(--surface); border: 1px solid var(--border-subtle);
@@ -194,13 +195,14 @@ table.pivot th { color: var(--muted); font-weight: 500; font-size: 0.8rem; text-
 /* Footer */
 footer { border-top: 1px solid var(--border-subtle); padding: 40px 0 48px; margin-top: 24px; }
 .foot-note { color: var(--muted-2); font-size: 0.85rem; margin-bottom: 8px; }
-.foot-note a { color: var(--muted); }
+.foot-note a { color: var(--muted); text-decoration: underline; }
 @media (max-width: 640px) {
   .nav-links a { padding: 7px 8px; font-size: 0.85rem; }
   .logo-sub { display: none; }
   .hero { padding: 56px 0 40px; }
   section { padding: 48px 0; }
   .letter-btn { min-width: 46px; }
+  .letters { min-height: 742px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
