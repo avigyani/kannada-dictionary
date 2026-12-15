@@ -84,10 +84,9 @@ section { padding: 64px 0; border-top: 1px solid var(--border-subtle); }
 .nav-links a:hover { color: var(--primary); text-decoration: none; background: var(--gold-soft); }
 /* Hero + search */
 .hero { padding: 84px 0 56px; text-align: center; border-top: none; min-height: 568px; box-sizing: border-box; }
-.hero h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); margin-bottom: 1rem; animation: hero-in 0.7s ease-out both; }
-.hero .eyebrow { animation: fade-in 0.5s ease-out both; }
-.hero .lead { margin: 0 auto 1.6rem; animation: fade-in 0.6s ease-out 0.08s both; }
-.search-box { display: flex; gap: 8px; max-width: 640px; margin: 0 auto 10px; animation: fade-in 0.6s ease-out 0.16s both; }
+.hero h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); margin-bottom: 1rem; }
+.hero .lead { margin: 0 auto 1.6rem; }
+.search-box { display: flex; gap: 8px; max-width: 640px; margin: 0 auto 10px; }
 .search-box input {
   flex: 1; min-width: 0; background: var(--surface); color: var(--text);
   border: 1px solid var(--border); border-radius: var(--radius-btn);
