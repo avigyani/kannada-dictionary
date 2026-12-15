@@ -1,6 +1,6 @@
 # Kannada Dictionary (ಕನ್ನಡ ನಿಘಂಟು)
 
-> Free online Kannada–English dictionary with 139,991 Kannada words and 247,643 English definitions. Search in Kannada script, roman letters, or English. 378 common-word pages, many with Hindi, Tamil, Telugu and Malayalam translations (approximate, via English).
+> Free online Kannada–English dictionary with 151,280 Kannada words and 261,169 English definitions. Search in Kannada script, roman letters, or English. 378 common-word pages, many with Hindi, Tamil, Telugu and Malayalam translations (approximate, via English).
 
 - Home: https://avigyani.com/kannada-dictionary/
 - About & sources: https://avigyani.com/kannada-dictionary/about.html
@@ -392,4 +392,5 @@
 ## Data
 
 - English meanings: Alar Kannada–English dictionary, V. Krishna, Open Database License (ODbL) — https://github.com/alar-dict/data, https://alar.ink
+- Additional words: Kannada Wiktionary, CC BY-SA 4.0 — https://kn.wiktionary.org/
 - Other-language translations (common words only): approximate, English-pivot.
