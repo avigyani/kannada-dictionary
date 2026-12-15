@@ -1,6 +1,6 @@
 # Kannada Dictionary (ಕನ್ನಡ ನಿಘಂಟು)
 
-> Free online Kannada–English dictionary with 139,991 Kannada words and 247,643 English definitions. Search in Kannada script, roman letters, or English. 277 common-word pages, many with Hindi, Tamil, Telugu and Malayalam translations (approximate, via English).
+> Free online Kannada–English dictionary with 139,991 Kannada words and 247,643 English definitions. Search in Kannada script, roman letters, or English. 378 common-word pages, many with Hindi, Tamil, Telugu and Malayalam translations (approximate, via English).
 
 - Home: https://avigyani.com/kannada-dictionary/
 - About & sources: https://avigyani.com/kannada-dictionary/about.html
@@ -286,6 +286,108 @@
 - ಮಲತಾಯಿ (mala tāyi) — stepmother: https://avigyani.com/kannada-dictionary/words/malatayi.html
 - ಮಲತಂದೆ (mala tande) — stepfather: https://avigyani.com/kannada-dictionary/words/malatande.html
 - ವಿಧವೆ (vidhave) — widow: https://avigyani.com/kannada-dictionary/words/vidhave.html
+
+- ಕೆಂಪು (kempu) — red: https://avigyani.com/kannada-dictionary/words/kempu.html
+- ಹಸಿರು (hasiru) — green: https://avigyani.com/kannada-dictionary/words/hasiru.html
+- ನೀಲಿ (nīli) — blue: https://avigyani.com/kannada-dictionary/words/nili.html
+- ಹಳದಿ (haḷadi) — yellow: https://avigyani.com/kannada-dictionary/words/haladi.html
+- ಕಪ್ಪು (kappu) — black: https://avigyani.com/kannada-dictionary/words/kappu.html
+- ಬಿಳಿ (biḷi) — white: https://avigyani.com/kannada-dictionary/words/bili.html
+- ಕಂದು (kandu) — brown: https://avigyani.com/kannada-dictionary/words/kandu.html
+- ಗುಲಾಬಿ (gulābi) — pink: https://avigyani.com/kannada-dictionary/words/gulabi.html
+- ಬಣ್ಣ (baṇṇa) — colour: https://avigyani.com/kannada-dictionary/words/banna.html
+- ಮಾವು (māvu) — mango: https://avigyani.com/kannada-dictionary/words/mavu.html
+- ಸೇಬು (sēbu) — apple: https://avigyani.com/kannada-dictionary/words/sebu.html
+- ದ್ರಾಕ್ಷಿ (drākṣi) — grapes: https://avigyani.com/kannada-dictionary/words/draksi.html
+- ನಿಂಬೆ (nimbe) — lemon: https://avigyani.com/kannada-dictionary/words/nimbe.html
+- ಕಿತ್ತಲೆ (kiittale) — orange: https://avigyani.com/kannada-dictionary/words/kiittale.html
+- ಅನಾನಸು (anānasu) — pineapple: https://avigyani.com/kannada-dictionary/words/ananasu.html
+- ಈರುಳ್ಳಿ (īruḷḷi) — onion: https://avigyani.com/kannada-dictionary/words/irulli.html
+- ಬೆಳ್ಳುಳ್ಳಿ (beḷḷuḷḷi) — garlic: https://avigyani.com/kannada-dictionary/words/bellulli.html
+- ಮೆಣಸು (meṇasu) — chilli: https://avigyani.com/kannada-dictionary/words/menasu.html
+- ಅಕ್ಕಿ (akki) — rice: https://avigyani.com/kannada-dictionary/words/akki.html
+- ಗೋಧಿ (gōdhi) — wheat: https://avigyani.com/kannada-dictionary/words/godhi.html
+- ತೆಂಗು (teŋgu) — coconut: https://avigyani.com/kannada-dictionary/words/tengu.html
+- ಎಣ್ಣೆ (eṇṇe) — oil: https://avigyani.com/kannada-dictionary/words/enne.html
+- ತುಪ್ಪ (tuppa) — ghee: https://avigyani.com/kannada-dictionary/words/tuppa.html
+- ಜೇನು (jēnu) — honey: https://avigyani.com/kannada-dictionary/words/jenu.html
+- ಅಡುಗೆ (aḍuge) — cooking: https://avigyani.com/kannada-dictionary/words/aduge.html
+- ಮೇಕೆ (mēke) — goat: https://avigyani.com/kannada-dictionary/words/meke.html
+- ಕುರಿ (kuri) — sheep: https://avigyani.com/kannada-dictionary/words/kuri.html
+- ಎಮ್ಮೆ (emme) — buffalo: https://avigyani.com/kannada-dictionary/words/emme.html
+- ಕೋಳಿ (kōḷi) — hen: https://avigyani.com/kannada-dictionary/words/koli.html
+- ನವಿಲು (navilu) — peacock: https://avigyani.com/kannada-dictionary/words/navilu.html
+- ಗಿಳಿ (giḷi) — parrot: https://avigyani.com/kannada-dictionary/words/gili.html
+- ಕಾಗೆ (kāge) — crow: https://avigyani.com/kannada-dictionary/words/kage.html
+- ಚಿಟ್ಟೆ (ciṭṭe) — butterfly: https://avigyani.com/kannada-dictionary/words/citte.html
+- ಇರುವೆ (iruve) — ant: https://avigyani.com/kannada-dictionary/words/iruve.html
+- ಆಮೆ (āme) — tortoise: https://avigyani.com/kannada-dictionary/words/ame.html
+- ಕುತ್ತಿಗೆ (kuttige) — neck: https://avigyani.com/kannada-dictionary/words/kuttige.html
+- ಭುಜ (bhuja) — shoulder: https://avigyani.com/kannada-dictionary/words/bhuja.html
+- ಎದೆ (ede) — chest: https://avigyani.com/kannada-dictionary/words/ede.html
+- ಬೆನ್ನು (bennu) — back: https://avigyani.com/kannada-dictionary/words/bennu.html
+- ಹೊಟ್ಟೆ (hoṭṭe) — stomach: https://avigyani.com/kannada-dictionary/words/hotte.html
+- ಮೊಣಕಾಲು (moṇa kālu) — knee: https://avigyani.com/kannada-dictionary/words/mona-kalu.html
+- ತುಟಿ (tuṭi) — lip: https://avigyani.com/kannada-dictionary/words/tuti.html
+- ನಾಲಗೆ (nālage) — tongue: https://avigyani.com/kannada-dictionary/words/nalage.html
+- ದೇವಸ್ಥಾನ (dēva sthāna) — temple: https://avigyani.com/kannada-dictionary/words/deva-sthana.html
+- ಚರ್ಚು (carcu) — church: https://avigyani.com/kannada-dictionary/words/carcu.html
+- ಮಸೀದಿ (masīdi) — mosque: https://avigyani.com/kannada-dictionary/words/masidi.html
+- ಕೋಟೆ (kōṭe) — fort: https://avigyani.com/kannada-dictionary/words/kote.html
+- ಅರಮನೆ (aramane) — palace: https://avigyani.com/kannada-dictionary/words/aramane.html
+- ತೋಟ (tōṭa) — garden: https://avigyani.com/kannada-dictionary/words/tota.html
+- ಕಾಡು (kāḍu) — forest: https://avigyani.com/kannada-dictionary/words/kadu.html
+- ಗುಡ್ಡ (guḍḍa) — hill: https://avigyani.com/kannada-dictionary/words/gudda.html
+- ಕೆರೆ (kere) — pond: https://avigyani.com/kannada-dictionary/words/kere.html
+- ಬಾವಿ (bāvi) — well: https://avigyani.com/kannada-dictionary/words/bavi.html
+- ಹೊಲ (hola) — field: https://avigyani.com/kannada-dictionary/words/hola.html
+- ವಕೀಲ (vakīla) — lawyer: https://avigyani.com/kannada-dictionary/words/vakila.html
+- ನ್ಯಾಯಾಧೀಶ (nyāyādhīśa) — judge: https://avigyani.com/kannada-dictionary/words/nyayadhisa.html
+- ಚಾಲಕ (cālaka) — driver: https://avigyani.com/kannada-dictionary/words/calaka.html
+- ಗಾಯಕ (gāyaka) — singer: https://avigyani.com/kannada-dictionary/words/gayaka.html
+- ನಟ (naṭa) — actor: https://avigyani.com/kannada-dictionary/words/nata.html
+- ಕವಿ (kavi) — poet: https://avigyani.com/kannada-dictionary/words/kavi.html
+- ಬರಹಗಾರ (barahagāra) — writer: https://avigyani.com/kannada-dictionary/words/barahagara.html
+- ರಾಜ (rāja) — king: https://avigyani.com/kannada-dictionary/words/raja.html
+- ರಾಣಿ (rāṇi) — queen: https://avigyani.com/kannada-dictionary/words/rani.html
+- ಜನ (jana) — people: https://avigyani.com/kannada-dictionary/words/jana.html
+- ಮನುಷ್ಯ (manuṣya) — human: https://avigyani.com/kannada-dictionary/words/manusya.html
+- ಹೆಂಗಸು (hengasu) — woman: https://avigyani.com/kannada-dictionary/words/hengasu.html
+- ದೇವರು (dēvaru) — god: https://avigyani.com/kannada-dictionary/words/devaru.html
+- ಹಬ್ಬ (habba) — festival: https://avigyani.com/kannada-dictionary/words/habba.html
+- ಆಡು (āḍu) — play: https://avigyani.com/kannada-dictionary/words/adu.html
+- ಕಲಿ (kali) — learn: https://avigyani.com/kannada-dictionary/words/kali.html
+- ಕಲಿಸು (kalisu) — teach: https://avigyani.com/kannada-dictionary/words/kalisu.html
+- ಕೊಡು (koḍu) — give: https://avigyani.com/kannada-dictionary/words/kodu.html
+- ತೆಗೆ (tege) — take: https://avigyani.com/kannada-dictionary/words/tege.html
+- ನಿಲ್ಲು (nillu) — stand: https://avigyani.com/kannada-dictionary/words/nillu.html
+- ತೆರೆ (tere) — open: https://avigyani.com/kannada-dictionary/words/tere.html
+- ಮುಚ್ಚು (muccu) — close: https://avigyani.com/kannada-dictionary/words/muccu.html
+- ಖರೀದಿಸು (kharīdi) — buy: https://avigyani.com/kannada-dictionary/words/kharidi.html
+- ಮಾರು (māru) — sell: https://avigyani.com/kannada-dictionary/words/maru.html
+- ಬಿಸಿ (bisi) — hot: https://avigyani.com/kannada-dictionary/words/bisi.html
+- ತಣ್ಣಗೆ (taṇṇage) — cold: https://avigyani.com/kannada-dictionary/words/tannage.html
+- ಉದ್ದ (udda) — long: https://avigyani.com/kannada-dictionary/words/udda.html
+- ಗಟ್ಟಿ (gaṭṭi) — strong: https://avigyani.com/kannada-dictionary/words/gatti.html
+- ಮೃದು (mřdu) — soft: https://avigyani.com/kannada-dictionary/words/mrdu.html
+- ಕಠಿಣ (kaṭhiṇa) — hard: https://avigyani.com/kannada-dictionary/words/kathina.html
+- ಶುದ್ಧ (śuddha) — clean: https://avigyani.com/kannada-dictionary/words/suddha.html
+- ಕೊಳಕು (koḷaku) — dirty: https://avigyani.com/kannada-dictionary/words/kolaku.html
+- ಮನಸ್ಸು (manassu) — mind: https://avigyani.com/kannada-dictionary/words/manassu.html
+- ಸೋಲು (sōlu) — defeat: https://avigyani.com/kannada-dictionary/words/solu.html
+- ಗೆಲುವು (geluvu) — victory: https://avigyani.com/kannada-dictionary/words/geluvu.html
+- ಪೆನ್ನು (pennu) — pen: https://avigyani.com/kannada-dictionary/words/pennu.html
+- ಚಿತ್ರ (citra) — picture: https://avigyani.com/kannada-dictionary/words/citra.html
+- ಅಕ್ಷರ (akṣara) — letter: https://avigyani.com/kannada-dictionary/words/aksara.html
+- ಶಬ್ದ (śabda) — sound: https://avigyani.com/kannada-dictionary/words/sabda.html
+- ಸಂಗೀತ (sangīta) — music: https://avigyani.com/kannada-dictionary/words/sangita.html
+- ನೃತ್ಯ (nřtya) — dance: https://avigyani.com/kannada-dictionary/words/nrtya.html
+- ಆಟ (āṭa) — game: https://avigyani.com/kannada-dictionary/words/ata.html
+- ಮಧ್ಯಾಹ್ನ (madhyāhna) — afternoon: https://avigyani.com/kannada-dictionary/words/madhyahna.html
+- ಮುಂಜಾನೆ (munjāne) — dawn: https://avigyani.com/kannada-dictionary/words/munjane.html
+- ಬೇಸಗೆ (bēsage) — summer: https://avigyani.com/kannada-dictionary/words/besage.html
+- ಚಳಿಗಾಲ (caḷigāla) — winter: https://avigyani.com/kannada-dictionary/words/caligala.html
+- ಮಳೆಗಾಲ (maḷegāla) — monsoon: https://avigyani.com/kannada-dictionary/words/malegala.html
 
 ## Data
 
