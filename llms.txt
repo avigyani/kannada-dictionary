@@ -1,6 +1,6 @@
 # Kannada Dictionary (ಕನ್ನಡ ನಿಘಂಟು)
 
-> Free online Kannada–English dictionary with 151,280 Kannada words and 261,169 English definitions. Search in Kannada script, roman letters, or English. 378 common-word pages, many with Hindi, Tamil, Telugu and Malayalam translations (approximate, via English).
+> Free online Kannada–English dictionary with 150k+ Kannada words (151,280) and 261,169 English definitions. Search in Kannada script, roman letters, or English. 378 common-word pages, many with Hindi, Tamil, Telugu and Malayalam translations (approximate, via English).
 
 - Home: https://avigyani.com/kannada-dictionary/
 - About & sources: https://avigyani.com/kannada-dictionary/about.html
